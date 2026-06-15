@@ -1,0 +1,45 @@
+# The image only needs the app, the inference module and the model artifacts.
+# Everything below is excluded to keep the build context (and image) small.
+
+# Version control & CI
+.git/
+.github/
+.gitattributes
+
+# Python caches & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Notebooks and raw/processed data (not needed at inference time)
+notebooks/
+data/
+*.ipynb
+*.csv
+
+# Documentation & project meta
+docs/
+*.md
+LICENSE
+
+# Tests & dev-only config
+tests/
+requirements-dev.txt
+pyproject.toml
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# One-off local helper scripts
+finalize_repo_v2.*
+fix_and_finalize.*
+push_extras.*
+push_to_github.*
+.__eoltest
