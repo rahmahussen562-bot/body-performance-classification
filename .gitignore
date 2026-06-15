@@ -1,0 +1,93 @@
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ---- Testing / linting / type checking ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+
+# ---- Environment / secrets (never commit) ----
+.env
+.env.*
+*.env
+!.env.example
+secrets.*
+credentials*
+*.pem
+*.key
+*.cfg.local
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Data / model artifacts (uncomment to exclude large/regenerable files) ----
+# data/processed/
+# models/*.pkl
+
+# ---- Local-only helper scripts (one-off automation, not part of the project) ----
+/finalize_repo_v2.bat
+/finalize_repo_v2.sh
+/fix_and_finalize.bat
+/fix_and_finalize.sh
+/push_extras.bat
+/push_extras.sh
+/push_to_github.bat
+/push_to_github.sh
+.__eoltest
+
+# ---- Redundant root-level originals ----
+# Relocated into notebooks/, data/, models/ and docs/. The canonical copies are
+# committed there; these originals are kept on disk only for the author's
+# convenience and are intentionally excluded from the repository. Safe to delete.
+/02_FEATURE_ENGINEERING.ipynb
+/03_MODEL_TESTING_DEPLOYMENT.ipynb
+/04_ML_PIPELINE.ipynb
+/AI &ML Models.ipynb
+/AI &ML Models 2.ipynb
+/AI_ML_Project_Handbook_final (2).pdf
+/bodyPerformance.csv
+/EDA-AI-CLEANED.ipynb
+/EDA-AI-CLEANED  n.ipynb
+/EDA-AI-CLEANEDnew.ipynb
+/encoders.pkl
+/scaler.pkl
+/Final one .ipynb
+/Phase2_3_ModelTraining.ipynb
+/X_train_final.csv
+/X_test_final.csv
+/y_train_final.csv
+/y_test_final.csv
+/EXPERT_COLLABORATION_SUMMARY.md
+/FILE_INDEX.md
+/PROJECT_COMPLETION_SUMMARY.md
+/QUICK_START.md
+/README_ML_PIPELINE.md

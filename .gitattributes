@@ -1,0 +1,39 @@
+# Normalize line endings so the repository always stores LF, regardless of the
+# contributor's OS. This prevents the noisy CRLF<->LF diffs that Windows editors
+# otherwise introduce. See: https://git-scm.com/docs/gitattributes
+
+# Default: treat files as text and check out with LF.
+* text=auto eol=lf
+
+# Source & configuration (explicit for clarity).
+*.py        text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+*.toml      text eol=lf
+*.cfg       text eol=lf
+*.ini       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.sh        text eol=lf
+*.bat       text eol=crlf
+Dockerfile  text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+
+# Large data files & notebooks: keep bytes exactly as stored, no EOL conversion.
+*.csv       -text
+*.tsv       -text
+*.ipynb     -text
+
+# Binary artifacts: never diff or convert.
+*.pkl       binary
+*.pdf       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.zip       binary
+*.gz        binary
+
+# Collapse notebook diffs in PRs (GitHub treats these as generated).
+*.ipynb     linguist-generated=true

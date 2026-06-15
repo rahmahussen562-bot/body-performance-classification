@@ -1,0 +1,30 @@
+[project]
+name = "body-performance-ml"
+version = "1.0.0"
+description = "Machine learning pipeline that classifies body performance (A-D) from physical fitness measurements."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# Notebooks are exploratory; lint the packaged source, not the notebooks.
+extend-exclude = ["notebooks", "*.ipynb"]
+
+[tool.ruff.lint]
+# E/W: pycodestyle, F: pyflakes, I: isort, B: bugbear, UP: pyupgrade
+select = ["E", "W", "F", "I", "B", "UP"]
+ignore = ["E501"]  # line length is handled by the formatter
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+extend-exclude = "notebooks/"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
